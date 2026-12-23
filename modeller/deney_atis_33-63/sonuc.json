@@ -1,0 +1,183 @@
+{
+  "bolme": "atis numarasina gore (test: 33-63)",
+  "test_atis_sayisi": 30,
+  "pencere": [
+    0,
+    700
+  ],
+  "kisiler": [
+    "server"
+  ],
+  "test_dogruluk": 0.94,
+  "karisiklik_matrisi": [
+    [
+      128,
+      12,
+      0
+    ],
+    [
+      0,
+      125,
+      0
+    ],
+    [
+      4,
+      8,
+      123
+    ]
+  ],
+  "zaman_dogruluk": [
+    {
+      "aralik_ms": "0-50",
+      "orta_ms": 25.0,
+      "dogruluk": 0.9130434782608695,
+      "kare": 23
+    },
+    {
+      "aralik_ms": "50-100",
+      "orta_ms": 75.0,
+      "dogruluk": 0.9230769230769231,
+      "kare": 26
+    },
+    {
+      "aralik_ms": "100-150",
+      "orta_ms": 125.0,
+      "dogruluk": 0.8461538461538461,
+      "kare": 26
+    },
+    {
+      "aralik_ms": "150-200",
+      "orta_ms": 175.0,
+      "dogruluk": 0.9629629629629629,
+      "kare": 27
+    },
+    {
+      "aralik_ms": "200-300",
+      "orta_ms": 250.0,
+      "dogruluk": 0.9137931034482759,
+      "kare": 58
+    },
+    {
+      "aralik_ms": "300-500",
+      "orta_ms": 400.0,
+      "dogruluk": 0.975,
+      "kare": 120
+    },
+    {
+      "aralik_ms": "500-701",
+      "orta_ms": 600.5,
+      "dogruluk": 0.9416666666666667,
+      "kare": 120
+    }
+  ],
+  "hareketten_sonra_dogruluk": [
+    {
+      "aralik_ms": "0-50",
+      "orta_ms": 25.0,
+      "dogruluk": 0.9047619047619048,
+      "kare": 21
+    },
+    {
+      "aralik_ms": "50-100",
+      "orta_ms": 75.0,
+      "dogruluk": 0.9,
+      "kare": 20
+    },
+    {
+      "aralik_ms": "100-150",
+      "orta_ms": 125.0,
+      "dogruluk": 0.9411764705882353,
+      "kare": 17
+    },
+    {
+      "aralik_ms": "150-250",
+      "orta_ms": 200.0,
+      "dogruluk": 0.967741935483871,
+      "kare": 31
+    },
+    {
+      "aralik_ms": "250-400",
+      "orta_ms": 325.0,
+      "dogruluk": 0.9137931034482759,
+      "kare": 58
+    },
+    {
+      "aralik_ms": "400-701",
+      "orta_ms": 550.5,
+      "dogruluk": 0.9887640449438202,
+      "kare": 89
+    }
+  ],
+  "gecmis": [
+    {
+      "epoch": 1,
+      "egitim_kayip": 0.4475958530948712,
+      "egitim_dogruluk": 0.8092307692307692,
+      "dogrulama_dogruluk": 0.9487179487179487,
+      "test_dogruluk": 0.695
+    },
+    {
+      "epoch": 2,
+      "egitim_kayip": 0.0774020256073429,
+      "egitim_dogruluk": 0.9692307692307692,
+      "dogrulama_dogruluk": 0.9615384615384616,
+      "test_dogruluk": 0.885
+    },
+    {
+      "epoch": 3,
+      "egitim_kayip": 0.05096781452974448,
+      "egitim_dogruluk": 0.9815384615384616,
+      "dogrulama_dogruluk": 0.9871794871794872,
+      "test_dogruluk": 0.94
+    },
+    {
+      "epoch": 4,
+      "egitim_kayip": 0.018593516601965978,
+      "egitim_dogruluk": 0.9969230769230769,
+      "dogrulama_dogruluk": 0.9871794871794872,
+      "test_dogruluk": 0.97
+    },
+    {
+      "epoch": 5,
+      "egitim_kayip": 0.006460845521293008,
+      "egitim_dogruluk": 1.0,
+      "dogrulama_dogruluk": 0.9871794871794872,
+      "test_dogruluk": 0.945
+    },
+    {
+      "epoch": 6,
+      "egitim_kayip": 0.006719880768885979,
+      "egitim_dogruluk": 0.9969230769230769,
+      "dogrulama_dogruluk": 0.9871794871794872,
+      "test_dogruluk": 0.9225
+    },
+    {
+      "epoch": 7,
+      "egitim_kayip": 0.007028760915765395,
+      "egitim_dogruluk": 1.0,
+      "dogrulama_dogruluk": 0.9871794871794872,
+      "test_dogruluk": 0.92
+    },
+    {
+      "epoch": 8,
+      "egitim_kayip": 0.004468860457149836,
+      "egitim_dogruluk": 1.0,
+      "dogrulama_dogruluk": 0.9871794871794872,
+      "test_dogruluk": 0.935
+    },
+    {
+      "epoch": 9,
+      "egitim_kayip": 0.00300999950689192,
+      "egitim_dogruluk": 1.0,
+      "dogrulama_dogruluk": 0.9743589743589743,
+      "test_dogruluk": 0.945
+    },
+    {
+      "epoch": 10,
+      "egitim_kayip": 0.007204098575390302,
+      "egitim_dogruluk": 0.9969230769230769,
+      "dogrulama_dogruluk": 0.9615384615384616,
+      "test_dogruluk": 0.805
+    }
+  ]
+}

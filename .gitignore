@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# buyuk / kisisel dosyalar
+*.mp4
+_to_delete/
+
+# bilgisayara ozel ya da otomatik indirilen
+modeller/kamera_ayari.json
+modeller/hand_landmarker.task
+modeller/deney_*/model.pt
+
+# veri: repoda sadece kirpilmis el kareleri (veri/kareler) ve veri/kayitlar.csv var
+veri/tam/
+veri/kareler_eski/
+veri/eski_oyun/
+veri/_kontrol/
+veri/kayitlar_yedek_*.csv
+oyun_kayitlari_deneme*.csv

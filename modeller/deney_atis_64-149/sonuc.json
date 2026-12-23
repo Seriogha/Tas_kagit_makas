@@ -1,0 +1,183 @@
+{
+  "bolme": "atis numarasina gore (test: 64-149)",
+  "test_atis_sayisi": 82,
+  "pencere": [
+    0,
+    700
+  ],
+  "kisiler": [
+    "server"
+  ],
+  "test_dogruluk": 0.8218125960061444,
+  "karisiklik_matrisi": [
+    [
+      299,
+      17,
+      145
+    ],
+    [
+      2,
+      418,
+      10
+    ],
+    [
+      4,
+      54,
+      353
+    ]
+  ],
+  "zaman_dogruluk": [
+    {
+      "aralik_ms": "0-50",
+      "orta_ms": 25.0,
+      "dogruluk": 0.8103448275862069,
+      "kare": 58
+    },
+    {
+      "aralik_ms": "50-100",
+      "orta_ms": 75.0,
+      "dogruluk": 0.7272727272727273,
+      "kare": 55
+    },
+    {
+      "aralik_ms": "100-150",
+      "orta_ms": 125.0,
+      "dogruluk": 0.8051948051948052,
+      "kare": 77
+    },
+    {
+      "aralik_ms": "150-200",
+      "orta_ms": 175.0,
+      "dogruluk": 0.8311688311688312,
+      "kare": 77
+    },
+    {
+      "aralik_ms": "200-300",
+      "orta_ms": 250.0,
+      "dogruluk": 0.7741935483870968,
+      "kare": 186
+    },
+    {
+      "aralik_ms": "300-500",
+      "orta_ms": 400.0,
+      "dogruluk": 0.8479809976247031,
+      "kare": 421
+    },
+    {
+      "aralik_ms": "500-701",
+      "orta_ms": 600.5,
+      "dogruluk": 0.8317757009345794,
+      "kare": 428
+    }
+  ],
+  "hareketten_sonra_dogruluk": [
+    {
+      "aralik_ms": "0-50",
+      "orta_ms": 25.0,
+      "dogruluk": 0.8351648351648352,
+      "kare": 91
+    },
+    {
+      "aralik_ms": "50-100",
+      "orta_ms": 75.0,
+      "dogruluk": 0.88,
+      "kare": 75
+    },
+    {
+      "aralik_ms": "100-150",
+      "orta_ms": 125.0,
+      "dogruluk": 0.9384615384615385,
+      "kare": 65
+    },
+    {
+      "aralik_ms": "150-250",
+      "orta_ms": 200.0,
+      "dogruluk": 0.9136690647482014,
+      "kare": 139
+    },
+    {
+      "aralik_ms": "250-400",
+      "orta_ms": 325.0,
+      "dogruluk": 0.9223300970873787,
+      "kare": 206
+    },
+    {
+      "aralik_ms": "400-701",
+      "orta_ms": 550.5,
+      "dogruluk": 0.9385964912280702,
+      "kare": 228
+    }
+  ],
+  "gecmis": [
+    {
+      "epoch": 1,
+      "egitim_kayip": 0.29573032157997203,
+      "egitim_dogruluk": 0.8966521106259098,
+      "dogrulama_dogruluk": 0.9827586206896551,
+      "test_dogruluk": 0.9070660522273426
+    },
+    {
+      "epoch": 2,
+      "egitim_kayip": 0.035989932569484004,
+      "egitim_dogruluk": 0.9898107714701602,
+      "dogrulama_dogruluk": 1.0,
+      "test_dogruluk": 0.8218125960061444
+    },
+    {
+      "epoch": 3,
+      "egitim_kayip": 0.025181309666397835,
+      "egitim_dogruluk": 0.992721979621543,
+      "dogrulama_dogruluk": 0.9655172413793104,
+      "test_dogruluk": 0.9224270353302612
+    },
+    {
+      "epoch": 4,
+      "egitim_kayip": 0.015250472009610357,
+      "egitim_dogruluk": 0.9970887918486172,
+      "dogrulama_dogruluk": 1.0,
+      "test_dogruluk": 0.8755760368663594
+    },
+    {
+      "epoch": 5,
+      "egitim_kayip": 0.006491604826655076,
+      "egitim_dogruluk": 0.9985443959243085,
+      "dogrulama_dogruluk": 1.0,
+      "test_dogruluk": 0.9293394777265745
+    },
+    {
+      "epoch": 6,
+      "egitim_kayip": 0.012458852248936024,
+      "egitim_dogruluk": 0.9956331877729258,
+      "dogrulama_dogruluk": 1.0,
+      "test_dogruluk": 0.8387096774193549
+    },
+    {
+      "epoch": 7,
+      "egitim_kayip": 0.01578002906391896,
+      "egitim_dogruluk": 0.9956331877729258,
+      "dogrulama_dogruluk": 1.0,
+      "test_dogruluk": 0.8133640552995391
+    },
+    {
+      "epoch": 8,
+      "egitim_kayip": 0.03314649882132263,
+      "egitim_dogruluk": 0.9912663755458515,
+      "dogrulama_dogruluk": 1.0,
+      "test_dogruluk": 0.8740399385560675
+    },
+    {
+      "epoch": 9,
+      "egitim_kayip": 0.014738353083840148,
+      "egitim_dogruluk": 0.9956331877729258,
+      "dogrulama_dogruluk": 1.0,
+      "test_dogruluk": 0.880184331797235
+    },
+    {
+      "epoch": 10,
+      "egitim_kayip": 0.004828117764114336,
+      "egitim_dogruluk": 1.0,
+      "dogrulama_dogruluk": 1.0,
+      "test_dogruluk": 0.8494623655913979
+    }
+  ]
+}
